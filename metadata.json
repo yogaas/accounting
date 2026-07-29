@@ -1,0 +1,6 @@
+{
+  "name": "POS Multi-Tenant Accounting Module",
+  "description": "Modul akuntansi inti POS multi-tenant dengan Chart of Accounts (COA), Jurnal Umum, Buku Besar, Neraca, dan Laba Rugi sesuai standar PSAK.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
